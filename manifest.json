@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "ClipStash",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Clipboard history manager. Never lose copied text again! Search, organize, and sync your clipboard across devices.",
   "author": "Jake Liu",
   "homepage_url": "https://github.com/JakeLiuMe/ClipStash",
