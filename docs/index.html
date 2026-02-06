@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClipStash - Clipboard History Manager</title>
+  <meta name="description" content="Never lose copied text again. ClipStash automatically saves everything you copy. Search, organize, and access your clipboard history.">
+  <meta property="og:title" content="ClipStash - Clipboard History Manager">
+  <meta property="og:description" content="Never lose copied text again. Search and access everything you've ever copied.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/JakeLiuMe/ClipStash/main/icons/icon128.png">
+  <link rel="icon" href="https://raw.githubusercontent.com/JakeLiuMe/ClipStash/main/icons/icon32.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+    .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+    header { text-align: center; padding: 60px 0; }
+    .logo { font-size: 80px; margin-bottom: 20px; }
+    h1 { 
+      font-size: 48px; 
+      background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+    }
+    .tagline { font-size: 20px; color: #94a3b8; margin-bottom: 30px; }
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 100%);
+      color: white;
+      padding: 16px 32px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 18px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(6, 182, 212, 0.4);
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin: 60px 0;
+    }
+    .feature {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 16px;
+      border: 1px solid #334155;
+    }
+    .feature-icon { font-size: 40px; margin-bottom: 15px; }
+    .feature h3 { font-size: 20px; margin-bottom: 10px; }
+    .feature p { color: #94a3b8; line-height: 1.6; }
+    .security {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      border-radius: 16px;
+      padding: 30px;
+      margin: 40px 0;
+    }
+    .security h2 { margin-bottom: 15px; display: flex; align-items: center; gap: 10px; }
+    .security p { color: #94a3b8; line-height: 1.8; }
+    .badge {
+      display: inline-block;
+      background: #334155;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      margin: 2px;
+    }
+    .badge.url { background: #164e63; color: #22d3ee; }
+    .badge.email { background: #4c1d95; color: #a78bfa; }
+    .badge.code { background: #166534; color: #4ade80; }
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      color: #64748b;
+      border-top: 1px solid #334155;
+    }
+    footer a { color: #06b6d4; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">📋</div>
+      <h1>ClipStash</h1>
+      <p class="tagline">Never lose copied text again.<br>Search and access everything you've ever copied.</p>
+      <a href="https://github.com/JakeLiuMe/ClipStash" class="cta-btn">Get It Free →</a>
+    </header>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">🔄</div>
+        <h3>Automatic Capture</h3>
+        <p>Every copy and cut is saved automatically. No extra clicks needed.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔍</div>
+        <h3>Instant Search</h3>
+        <p>Find any clip instantly. Search through hundreds of saved items.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🏷️</div>
+        <h3>Smart Detection</h3>
+        <p>Auto-detects content type: <span class="badge url">URL</span> <span class="badge email">Email</span> <span class="badge code">Code</span></p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📌</div>
+        <h3>Pin Important Clips</h3>
+        <p>Keep frequently used text at the top for quick access.</p>
+      </div>
+    </div>
+
+    <div class="security">
+      <h2>🔒 Security First</h2>
+      <p>
+        <strong>Your clipboard may contain sensitive data.</strong> That's why ClipStash automatically 
+        <strong>disables capture</strong> on banking sites, password managers, and login pages. 
+        All data is stored locally on your device — never sent anywhere. No cloud, no account, no tracking.
+      </p>
+    </div>
+
+    <footer>
+      <p>Made with ❤️ by <a href="https://github.com/JakeLiuMe">Jake Liu</a></p>
+      <p style="margin-top: 10px;"><a href="https://github.com/JakeLiuMe/ClipStash">GitHub</a> • MIT License</p>
+    </footer>
+  </div>
+</body>
+</html>
