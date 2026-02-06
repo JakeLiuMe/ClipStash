@@ -39,7 +39,7 @@
 4. **Search** - Type to filter your history
 5. **Pin** - Click 📌 to keep important clips at top
 
-## 🛡️ Privacy
+## 🛡️ Privacy & Security
 
 ClipStash:
 - Stores everything locally on your device
@@ -47,6 +47,21 @@ ClipStash:
 - Does NOT send data anywhere
 - Does NOT require an account
 - Works completely offline
+
+### ⚠️ Security Note
+
+**Clipboard may contain sensitive data** (passwords, API keys, etc.)
+
+ClipStash automatically **disables capture** on sensitive sites:
+- Banking sites (Chase, Wells Fargo, Bank of America, etc.)
+- Password managers (1Password, Bitwarden, LastPass, etc.)
+- Login pages (Google, Microsoft, AWS, etc.)
+- Payment sites (PayPal, Stripe, etc.)
+
+For maximum security:
+- Review your clipboard history periodically
+- Delete sensitive clips after use
+- Consider clearing history before sharing your computer
 
 ## 💡 Pro Features (Coming Soon)
 
